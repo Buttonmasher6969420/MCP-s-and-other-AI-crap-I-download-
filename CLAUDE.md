@@ -108,3 +108,7 @@ See `.env.example`. Minimum to run:
 - Paid ad spend / SEM
 - Trading, dropshipping, or any other monetization model — that's a different product
 - Multi-tenant / SaaS features
+
+## Resuming a session
+
+If you're picking this project up after a break, **read [`docs/next-steps.md`](./docs/next-steps.md) first.** It captures the current state, the immediate blocking action, and the open questions waiting on the user.
