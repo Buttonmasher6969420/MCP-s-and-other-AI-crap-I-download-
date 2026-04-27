@@ -1,0 +1,21 @@
+# Queue of topics to publish. The pipeline pops from the top and appends consumed
+# entries to `consumed:`. Add new ones at the bottom of `queue:`.
+#
+# Format: each item must include `keyword` (the buyer-intent search query),
+# `niche` (used for rotation + reporting), and optional `notes`.
+
+queue:
+  - keyword: best ergonomic keyboards under 100
+    niche: home-office
+  - keyword: mechanical keyboard switches explained
+    niche: home-office
+  - keyword: best standing desk converters 2026
+    niche: home-office
+  - keyword: beginner fountain pen recommendations
+    niche: hobby-pens
+  - keyword: best pour over coffee maker for beginners
+    niche: kitchen
+  - keyword: cycling gloves for cold weather
+    niche: cycling
+
+consumed: []
